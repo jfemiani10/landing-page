@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: small;
+}
+
+.button { 
+    color: white;
+    background-color: #3882f6;
+    padding: 10px 25px;
+    border-radius: 10px;
+    margin: 10px 0px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% navbar stuff %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1F2937;
+    color: white;
+    padding: 10px 20%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+}
+
+.logo {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.navbar-menu ul {
+    list-style-type: none;
+    display: flex;
+}
+
+.navbar-menu ul {
+    list-style-type: none;
+    display: flex;
+}
+
+.navbar-menu ul a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 10px;
+}
+
+.navbar-menu ul a:hover {
+    background-color: #555;
+}
+
+main {
+    padding-top: 70px;
+}
+
+/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% top section %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+.welcome-container {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1F2937;
+    width: 100%;
+    height: max-content;
+    padding: 50px 20%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.welcome-container h1 {
+    font-size: 48px;
+    color: #f9FaF8;
+    font-weight: 900;
+}
+
+.welcome-container p {
+    font-size: 18px;
+    color: #e5e7eb;
+    margin: 10px 0px;
+}
+
+.welcome-container img {
+    height: 100px;
+    width: auto;
+    border-radius: 10px;
+}
+
+/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% top section %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+.info-container {
+    font-family: 'Roboto', sans-serif;
+    width: 100%;
+    height: max-content;
+    padding: 50px 20%;
+    justify-content: space-between;
+}
+
+.info-container h1 {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    text-align: center;
+}
+
+.info {
+    margin: 40px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.info div {
+    text-align: center;
+    width: 100px;
+}
+
+.info p {
+    text-align: center;
+}
+
+.info img {
+    height: 100px;
+    width: auto;
+    border-radius: 10px;
+    border: #3882f6 solid  4px;
+}
+
+/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% Quote section %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+.quote-container {
+    font-family: 'Roboto', sans-serif;
+    background-color: #e5e7eb;
+    width: 100%;
+    height: max-content;
+    padding: 50px 30%;
+}
+
+.quote-container p {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote-container .author {
+    font-weight: 900;
+    text-align: right;
+}
+
+
+/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% call section %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+
+.call-container {
+    font-family: 'Roboto', sans-serif;
+    width: 100%;
+    height: max-content;
+    padding: 50px 20%;
+}
+
+.call-container .blue {
+    background-color:#3882f6;
+    color: white;
+    padding: 40px 80px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.call-container h2 {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.call-container p {
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.call-container .blue div .button { 
+    border: #f9FaF8 solid 2px;
+}
+
+/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% Footer section %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+
+footer {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1F2937;
+    width: 100%;
+    height: max-content;
+    padding: 50px 20%;
+}
+
+footer p {
+    text-align: center;
+    color: white;
+}
+
