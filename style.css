@@ -38,6 +38,8 @@ body {
     height: 50px;
     width: auto;
     display: block;
+    border: #3882f6 solid 1px;
+    border-radius: 10px;
 }
 
 .navbar-menu ul {
@@ -81,6 +83,7 @@ main {
     font-size: 48px;
     color: #f9FaF8;
     font-weight: 900;
+    scroll-margin-top: 70px;
 }
 
 .welcome-container p {
@@ -90,12 +93,13 @@ main {
 }
 
 .welcome-container img {
-    height: 100px;
+    height: 300px;
     width: auto;
     border-radius: 10px;
+    border:white solid 2px;
 }
 
-/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% top section %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
+/* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% info section %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
 .info-container {
     font-family: 'Roboto', sans-serif;
     width: 100%;
@@ -109,6 +113,7 @@ main {
     color: #1f2937;
     font-weight: 900;
     text-align: center;
+    scroll-margin-top: 70px;
 }
 
 .info {
@@ -120,7 +125,10 @@ main {
 
 .info div {
     text-align: center;
-    width: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 150px;
 }
 
 .info p {
@@ -128,10 +136,11 @@ main {
 }
 
 .info img {
-    height: 100px;
+    height: 150px;
     width: auto;
     border-radius: 10px;
     border: #3882f6 solid  4px;
+    object-fit: contain;
 }
 
 /* %%%%%%%%%%%%%%%%%%%%%%%%%%%%% Quote section %%%%%%%%%%%%%%%%%%%%%%%%%%%%%*/
@@ -148,6 +157,7 @@ main {
     color: #1f2937;
     font-weight: 300;
     font-style: italic;
+    scroll-margin-top: 70px;
 }
 
 .quote-container .author {
